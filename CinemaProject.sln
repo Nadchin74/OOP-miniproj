@@ -11,6 +11,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cinema.ConsoleApp", "Cinema
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cinema.Tests", "Cinema.Tests\Cinema.Tests.csproj", "{3508AAF8-981E-42AE-97A8-DCF14B775854}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cinema.Infrastructure", "Cinema.Infrastructure\Cinema.Infrastructure.csproj", "{C6B0DE81-891A-49AE-B87E-7F65C191CE8E}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -36,5 +38,9 @@ Global
 		{3508AAF8-981E-42AE-97A8-DCF14B775854}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{3508AAF8-981E-42AE-97A8-DCF14B775854}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{3508AAF8-981E-42AE-97A8-DCF14B775854}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C6B0DE81-891A-49AE-B87E-7F65C191CE8E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6B0DE81-891A-49AE-B87E-7F65C191CE8E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6B0DE81-891A-49AE-B87E-7F65C191CE8E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6B0DE81-891A-49AE-B87E-7F65C191CE8E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

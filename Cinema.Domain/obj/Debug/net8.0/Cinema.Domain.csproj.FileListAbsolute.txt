@@ -9,3 +9,4 @@ D:\OOP-miniproj\Cinema.Domain\obj\Debug\net8.0\Cinema.Domain.dll
 D:\OOP-miniproj\Cinema.Domain\obj\Debug\net8.0\refint\Cinema.Domain.dll
 D:\OOP-miniproj\Cinema.Domain\obj\Debug\net8.0\Cinema.Domain.pdb
 D:\OOP-miniproj\Cinema.Domain\obj\Debug\net8.0\ref\Cinema.Domain.dll
+D:\OOP-miniproj\Cinema.Domain\obj\Debug\net8.0\Cinema.Domain.sourcelink.json
