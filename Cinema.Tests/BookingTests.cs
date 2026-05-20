@@ -1,5 +1,6 @@
 using System;
 using Cinema.Domain;
+using Cinema.Domain.Exceptions; // Підключили нашу нову помилку
 using Xunit;
 
 namespace Cinema.Tests
@@ -9,20 +10,20 @@ namespace Cinema.Tests
         [Fact]
         public void BookSeat_ShouldSucceed_WhenSeatIsAvailable()
         {
-            // Arrange (Налаштування)
+            // Arrange
             var movie = new Movie("Dune: Part Two", 166);
             var session = new Session(movie, DateTime.Now.AddDays(1), 50);
             int seatToBook = 15;
             string customer = "Ivan Petrenko";
 
-            // Act (Дія)
+            // Act
             var ticket = session.BookSeat(seatToBook, customer);
 
-            // Assert (Перевірка результату)
+            // Assert
             Assert.NotNull(ticket);
             Assert.Equal(seatToBook, ticket.SeatNumber);
             Assert.Equal(customer, ticket.CustomerName);
-            Assert.False(session.IsSeatAvailable(seatToBook)); // Місце тепер має бути зайняте
+            Assert.False(session.IsSeatAvailable(seatToBook));
         }
 
         [Fact]
@@ -32,14 +33,15 @@ namespace Cinema.Tests
             var movie = new Movie("Dune: Part Two", 166);
             var session = new Session(movie, DateTime.Now.AddDays(1), 50);
             int seatToBook = 15;
-            session.BookSeat(seatToBook, "Ivan Petrenko"); // Перше бронювання
+            session.BookSeat(seatToBook, "Ivan Petrenko"); 
 
-            // Act & Assert (Очікуємо помилку при повторному бронюванні)
-            var exception = Assert.Throws<InvalidOperationException>(() => 
+            // Act & Assert 
+            // Тепер тест очікує нашу кастомну помилку SeatUnavailableException
+            var exception = Assert.Throws<SeatUnavailableException>(() => 
                 session.BookSeat(seatToBook, "Anna Kos")
             );
 
-            Assert.Contains("is not available", exception.Message);
+            Assert.Equal(seatToBook, exception.SeatNumber);
         }
     }
 }

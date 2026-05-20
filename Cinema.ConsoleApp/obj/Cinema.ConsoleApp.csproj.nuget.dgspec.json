@@ -90,6 +90,9 @@
             "projectReferences": {
               "D:\\OOP-miniproj\\Cinema.Application\\Cinema.Application.csproj": {
                 "projectPath": "D:\\OOP-miniproj\\Cinema.Application\\Cinema.Application.csproj"
+              },
+              "D:\\OOP-miniproj\\Cinema.Infrastructure\\Cinema.Infrastructure.csproj": {
+                "projectPath": "D:\\OOP-miniproj\\Cinema.Infrastructure\\Cinema.Infrastructure.csproj"
               }
             }
           }
@@ -166,6 +169,74 @@
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.413/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\OOP-miniproj\\Cinema.Infrastructure\\Cinema.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\OOP-miniproj\\Cinema.Infrastructure\\Cinema.Infrastructure.csproj",
+        "projectName": "Cinema.Infrastructure",
+        "projectPath": "D:\\OOP-miniproj\\Cinema.Infrastructure\\Cinema.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\Паша\\.nuget\\packages\\",
+        "outputPath": "D:\\OOP-miniproj\\Cinema.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Паша\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\OOP-miniproj\\Cinema.Application\\Cinema.Application.csproj": {
+                "projectPath": "D:\\OOP-miniproj\\Cinema.Application\\Cinema.Application.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "System.Text.Json": {
+              "target": "Package",
+              "version": "[10.0.8, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",

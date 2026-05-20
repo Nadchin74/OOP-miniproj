@@ -102,3 +102,10 @@ D:\OOP-miniproj\Cinema.Tests\obj\Debug\net8.0\refint\Cinema.Tests.dll
 D:\OOP-miniproj\Cinema.Tests\obj\Debug\net8.0\Cinema.Tests.pdb
 D:\OOP-miniproj\Cinema.Tests\obj\Debug\net8.0\Cinema.Tests.genruntimeconfig.cache
 D:\OOP-miniproj\Cinema.Tests\obj\Debug\net8.0\ref\Cinema.Tests.dll
+D:\OOP-miniproj\Cinema.Tests\obj\Debug\net8.0\Cinema.Tests.sourcelink.json
+D:\OOP-miniproj\Cinema.Tests\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\OOP-miniproj\Cinema.Tests\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\OOP-miniproj\Cinema.Tests\bin\Debug\net8.0\System.Text.Json.dll
+D:\OOP-miniproj\Cinema.Tests\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\OOP-miniproj\Cinema.Tests\bin\Debug\net8.0\Cinema.Infrastructure.dll
+D:\OOP-miniproj\Cinema.Tests\bin\Debug\net8.0\Cinema.Infrastructure.pdb
