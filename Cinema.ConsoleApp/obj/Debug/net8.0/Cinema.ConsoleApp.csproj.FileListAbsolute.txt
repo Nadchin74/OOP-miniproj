@@ -18,3 +18,10 @@ D:\OOP-miniproj\Cinema.ConsoleApp\obj\Debug\net8.0\refint\Cinema.ConsoleApp.dll
 D:\OOP-miniproj\Cinema.ConsoleApp\obj\Debug\net8.0\Cinema.ConsoleApp.pdb
 D:\OOP-miniproj\Cinema.ConsoleApp\obj\Debug\net8.0\Cinema.ConsoleApp.genruntimeconfig.cache
 D:\OOP-miniproj\Cinema.ConsoleApp\obj\Debug\net8.0\ref\Cinema.ConsoleApp.dll
+D:\OOP-miniproj\Cinema.ConsoleApp\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\OOP-miniproj\Cinema.ConsoleApp\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\OOP-miniproj\Cinema.ConsoleApp\bin\Debug\net8.0\System.Text.Json.dll
+D:\OOP-miniproj\Cinema.ConsoleApp\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\OOP-miniproj\Cinema.ConsoleApp\bin\Debug\net8.0\Cinema.Infrastructure.dll
+D:\OOP-miniproj\Cinema.ConsoleApp\bin\Debug\net8.0\Cinema.Infrastructure.pdb
+D:\OOP-miniproj\Cinema.ConsoleApp\obj\Debug\net8.0\Cinema.ConsoleApp.sourcelink.json

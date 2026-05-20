@@ -1,18 +1,20 @@
 using System;
 using System.Collections.Generic;
-using System.Linq;
+using System.Text.Json.Serialization;
+using Cinema.Domain.Exceptions; // Підключили папку з нашою помилкою
 
 namespace Cinema.Domain
 {
     public class Movie
     {
-        public Guid Id { get; } = Guid.NewGuid();
-        public string Title { get; private set; }
-        public int DurationMinutes { get; private set; }
+        public Guid Id { get; set; } = Guid.NewGuid();
+        public string Title { get; set; } = string.Empty; 
+        public int DurationMinutes { get; set; }
+
+        public Movie() { } 
 
         public Movie(string title, int durationMinutes)
         {
-            if (string.IsNullOrWhiteSpace(title)) throw new ArgumentException("Title cannot be empty");
             Title = title;
             DurationMinutes = durationMinutes;
         }
@@ -20,48 +22,48 @@ namespace Cinema.Domain
 
     public class Session
     {
-        public Guid Id { get; } = Guid.NewGuid();
-        public Movie Movie { get; private set; }
-        public DateTime StartTime { get; private set; }
-        public int TotalSeats { get; private set; }
+        public Guid Id { get; set; } = Guid.NewGuid();
+        public Movie Movie { get; set; } = null!; 
+        public DateTime StartTime { get; set; }
+        public int TotalSeats { get; set; }
         
-        private readonly List<int> _bookedSeats = new List<int>();
-        public IReadOnlyList<int> BookedSeats => _bookedSeats.AsReadOnly();
+        [JsonInclude]
+        public List<int> BookedSeats = new List<int>();
+
+        public Session() { } 
 
         public Session(Movie movie, DateTime startTime, int totalSeats)
         {
-            Movie = movie ?? throw new ArgumentNullException(nameof(movie));
+            Movie = movie;
             StartTime = startTime;
             TotalSeats = totalSeats;
         }
 
         public bool IsSeatAvailable(int seatNumber)
         {
-            return seatNumber > 0 && seatNumber <= TotalSeats && !_bookedSeats.Contains(seatNumber);
+            return seatNumber > 0 && seatNumber <= TotalSeats && !BookedSeats.Contains(seatNumber);
         }
 
         public Ticket BookSeat(int seatNumber, string customerName)
         {
             if (!IsSeatAvailable(seatNumber))
-            {
-                throw new InvalidOperationException($"Seat {seatNumber} is not available.");
-            }
+                throw new SeatUnavailableException(seatNumber); // Наша власна помилка
 
-            _bookedSeats.Add(seatNumber);
+            BookedSeats.Add(seatNumber);
             return new Ticket(this, seatNumber, customerName);
         }
     }
 
     public class Ticket
     {
-        public Guid Id { get; } = Guid.NewGuid();
-        public Session Session { get; private set; }
-        public int SeatNumber { get; private set; }
-        public string CustomerName { get; private set; }
+        public Guid Id { get; set; } = Guid.NewGuid();
+        public int SeatNumber { get; set; }
+        public string CustomerName { get; set; } = string.Empty; 
+
+        public Ticket() { } 
 
         internal Ticket(Session session, int seatNumber, string customerName)
         {
-            Session = session;
             SeatNumber = seatNumber;
             CustomerName = customerName;
         }
