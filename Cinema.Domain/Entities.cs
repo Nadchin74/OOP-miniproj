@@ -1,17 +1,17 @@
 using System;
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
+using Cinema.Domain.Exceptions; // Підключили папку з нашою помилкою
 
 namespace Cinema.Domain
 {
     public class Movie
     {
         public Guid Id { get; set; } = Guid.NewGuid();
-        // Додано = string.Empty, щоб прибрати warning
         public string Title { get; set; } = string.Empty; 
         public int DurationMinutes { get; set; }
 
-        public Movie() { } // Для JSON
+        public Movie() { } 
 
         public Movie(string title, int durationMinutes)
         {
@@ -23,7 +23,6 @@ namespace Cinema.Domain
     public class Session
     {
         public Guid Id { get; set; } = Guid.NewGuid();
-        // Додано = null!, щоб сказати компілятору, що ми гарантуємо наявність значення
         public Movie Movie { get; set; } = null!; 
         public DateTime StartTime { get; set; }
         public int TotalSeats { get; set; }
@@ -31,7 +30,7 @@ namespace Cinema.Domain
         [JsonInclude]
         public List<int> BookedSeats = new List<int>();
 
-        public Session() { } // Для JSON
+        public Session() { } 
 
         public Session(Movie movie, DateTime startTime, int totalSeats)
         {
@@ -48,7 +47,7 @@ namespace Cinema.Domain
         public Ticket BookSeat(int seatNumber, string customerName)
         {
             if (!IsSeatAvailable(seatNumber))
-                throw new InvalidOperationException($"Seat {seatNumber} is not available.");
+                throw new SeatUnavailableException(seatNumber); // Наша власна помилка
 
             BookedSeats.Add(seatNumber);
             return new Ticket(this, seatNumber, customerName);
@@ -59,10 +58,9 @@ namespace Cinema.Domain
     {
         public Guid Id { get; set; } = Guid.NewGuid();
         public int SeatNumber { get; set; }
-        // Додано = string.Empty, щоб прибрати warning
         public string CustomerName { get; set; } = string.Empty; 
 
-        public Ticket() { } // Для JSON
+        public Ticket() { } 
 
         internal Ticket(Session session, int seatNumber, string customerName)
         {
