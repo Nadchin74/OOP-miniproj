@@ -1,0 +1,26 @@
+[
+  {
+    "Id": "7d1c8fb4-60c6-4f7b-8181-fef5e50c9ab1",
+    "Movie": {
+      "Id": "92aab946-83f3-4937-a801-cf517f940064",
+      "Title": "Dune: Part Two",
+      "DurationMinutes": 166
+    },
+    "StartTime": "2026-05-21T02:34:45.2997114+07:00",
+    "TotalSeats": 50,
+    "BookedSeats": [
+      10
+    ]
+  },
+  {
+    "Id": "11f366f8-6fa0-4739-b0cf-506e656e14b3",
+    "Movie": {
+      "Id": "2221d5e1-cdda-4bd4-a66b-744054bb399a",
+      "Title": "Oppenheimer",
+      "DurationMinutes": 180
+    },
+    "StartTime": "2026-05-22T00:34:45.307183+07:00",
+    "TotalSeats": 30,
+    "BookedSeats": []
+  }
+]
