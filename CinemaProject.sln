@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cinema.Domain", "Cinema.Domain\Cinema.Domain.csproj", "{06C60355-E412-4398-9726-A3D497B8C1E4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cinema.Application", "Cinema.Application\Cinema.Application.csproj", "{05CD8528-BA93-4D3D-98D4-B7AF96BC7C14}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cinema.ConsoleApp", "Cinema.ConsoleApp\Cinema.ConsoleApp.csproj", "{C8E7124C-0930-405D-8F39-AA55E8693429}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cinema.Tests", "Cinema.Tests\Cinema.Tests.csproj", "{3508AAF8-981E-42AE-97A8-DCF14B775854}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{06C60355-E412-4398-9726-A3D497B8C1E4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{06C60355-E412-4398-9726-A3D497B8C1E4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{06C60355-E412-4398-9726-A3D497B8C1E4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{06C60355-E412-4398-9726-A3D497B8C1E4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{05CD8528-BA93-4D3D-98D4-B7AF96BC7C14}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05CD8528-BA93-4D3D-98D4-B7AF96BC7C14}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05CD8528-BA93-4D3D-98D4-B7AF96BC7C14}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05CD8528-BA93-4D3D-98D4-B7AF96BC7C14}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C8E7124C-0930-405D-8F39-AA55E8693429}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C8E7124C-0930-405D-8F39-AA55E8693429}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C8E7124C-0930-405D-8F39-AA55E8693429}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C8E7124C-0930-405D-8F39-AA55E8693429}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3508AAF8-981E-42AE-97A8-DCF14B775854}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3508AAF8-981E-42AE-97A8-DCF14B775854}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3508AAF8-981E-42AE-97A8-DCF14B775854}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3508AAF8-981E-42AE-97A8-DCF14B775854}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
