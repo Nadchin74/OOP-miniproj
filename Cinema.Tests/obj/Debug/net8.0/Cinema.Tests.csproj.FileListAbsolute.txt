@@ -102,3 +102,4 @@ D:\OOP-miniproj\Cinema.Tests\obj\Debug\net8.0\refint\Cinema.Tests.dll
 D:\OOP-miniproj\Cinema.Tests\obj\Debug\net8.0\Cinema.Tests.pdb
 D:\OOP-miniproj\Cinema.Tests\obj\Debug\net8.0\Cinema.Tests.genruntimeconfig.cache
 D:\OOP-miniproj\Cinema.Tests\obj\Debug\net8.0\ref\Cinema.Tests.dll
+D:\OOP-miniproj\Cinema.Tests\obj\Debug\net8.0\Cinema.Tests.sourcelink.json

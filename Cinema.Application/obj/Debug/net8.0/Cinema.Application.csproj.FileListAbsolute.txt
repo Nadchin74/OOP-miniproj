@@ -13,3 +13,4 @@ D:\OOP-miniproj\Cinema.Application\obj\Debug\net8.0\Cinema.Application.dll
 D:\OOP-miniproj\Cinema.Application\obj\Debug\net8.0\refint\Cinema.Application.dll
 D:\OOP-miniproj\Cinema.Application\obj\Debug\net8.0\Cinema.Application.pdb
 D:\OOP-miniproj\Cinema.Application\obj\Debug\net8.0\ref\Cinema.Application.dll
+D:\OOP-miniproj\Cinema.Application\obj\Debug\net8.0\Cinema.Application.sourcelink.json
